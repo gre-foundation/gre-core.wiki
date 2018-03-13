@@ -21,13 +21,6 @@ cmake -DBOOST_ROOT=~/boost160 .
 * [[Blockchain Objects|Blockchain Objects]]
 * [[Wallet / Full Nodes / Witness Nodes|Wallet_Full_Nodes_Witness_Nodes]]
 
-### Wallet
-* [[CLI Wallet Cookbook|CLI-Wallet-Cookbook]]
-* [[Wallet Login Protocol|Wallet Login Protocol]]
-* [[Wallet Merchant Protocol|Wallet Merchant Protocol]]
-* [[Wallet Argument Format|Wallet Argument Format]]
-* [[Wallet 2-Factor Authentication Protocol|Wallet 2-Factor Authentication Protocol]]
-
 ### Contributing
 * [[General API|API]]
 * [[Websocket Subscriptions|Websocket Subscriptions]]
