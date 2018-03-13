@@ -1,3 +1,4 @@
+**Note:this document is from bitshares wiki,not tested**
 Windows - Visual Studio 2013
 ============================
 #### Prerequisites ####
