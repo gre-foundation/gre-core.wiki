@@ -38,5 +38,5 @@ cmake -DBOOST_ROOT=~/boost160 .
 * [[Monitoring Accounts|Monitoring accounts]]
 
 ### Witnesses
-* [[How to become an active witness in BitShares 2.0|How to become an active witness in BitShares 2.0]]
+* [[How to become an active witness in GRE|How to become an active witness in GRE]]
 * [[How to setup your witness for test net (Ubuntu 14.04)|How to setup your witness for test net (Ubuntu 14.04)]]
