@@ -19,7 +19,7 @@ cmake -DBOOST_ROOT=~/boost160 .
 
 ### Architecture
 * [[Blockchain Objects|Blockchain Objects]]
-* [[Wallet / Full Nodes / Witness Nodes|Wallet_Full Nodes_Witness_Nodes]]
+* [[Wallet / Full Nodes / Witness Nodes|Wallet_Full_Nodes_Witness_Nodes]]
 * [[Stealth Transfers|StealthTransfers]]
 
 ### Wallet
