@@ -12,7 +12,7 @@ cmake -DOPENSSL_INCLUDE_DIR=/usr/include/openssl-1.0 -DOPENSSL_SSL_LIBRARY=/usr/
 cmake -DBOOST_ROOT=~/boost160 .
 ```
 
-* [[Ubuntu Linux|BUILD_UBUNTU]] [中文版|BUILD_UBUNTU_CHN]
+* [[Ubuntu Linux|BUILD_UBUNTU]] [[中文版|BUILD_UBUNTU_CHN]]
 * [[OS X|Building-on-OS-X]]
 * [[Windows|BUILD_WIN32]]
 * [[Web and light wallets|Web-and-light-wallets-release-procedure]]
