@@ -7,6 +7,10 @@ The following dependencies were necessary for a clean install of Ubuntu 16.04 LT
 
     sudo apt-get install cmake make libbz2-dev libdb++-dev libdb-dev libssl-dev openssl libreadline-dev autoconf libtool git ntp
 
+if you want to enable elastic search plugin (which is enabled by default)
+
+    sudo apt-get install libcurl4-openssl-dev
+
 ## Build BitShares Core
 
     cd ..
