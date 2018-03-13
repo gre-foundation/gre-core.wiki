@@ -1,4 +1,4 @@
-BitShares OS X Build Instructions
+GRE-Core OS X Build Instructions
 ===============================
 
 1. Install XCode and its command line tools by following the instructions here: https://guide.macports.org/#installing.xcode. 
