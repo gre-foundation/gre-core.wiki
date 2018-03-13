@@ -15,7 +15,7 @@ cmake -DBOOST_ROOT=~/boost160 .
 * [[Ubuntu Linux|BUILD_UBUNTU]] | [[中文版|BUILD_UBUNTU_CHN]]
 * [[OS X| BUILD_OSX]] | [[中文版|BUILD_OSX_CHN]]
 * [[Windows|BUILD_WIN32]]
-* [[Web and light wallets|Web-and-light-wallets-release-procedure]]
+* [[Web and light wallets|Web-and-light-wallets]]
 
 ### Architecture
 * [[Blockchain Objects|Blockchain Objects]]
